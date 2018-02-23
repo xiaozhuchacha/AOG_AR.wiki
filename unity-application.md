@@ -1,2 +1,4 @@
+* Display or attach a printed copy of [Hiro.png](https://github.com/xiaozhuchacha/AOG_AR/blob/master/Hiro.png) on the robot. The front camera on the Hololens will recognize this AR marker and track the position of it relative to the Hololens.
 * Set up your development environment and tools with this [guide](https://developer.microsoft.com/en-us/windows/mixed-reality/install_the_tools).
+* In Unity, modify the `ARUWP Marker` component under `Managers` object to reflect the actual size of the AR marker.
 * Build the application and deploy it to Hololens by following the steps below "Export the project from Unity to Visual Studio" in this [guide](https://developer.microsoft.com/en-us/windows/mixed-reality/holograms_101).
