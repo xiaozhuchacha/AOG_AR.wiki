@@ -1,0 +1,2 @@
+* Set up your development environment and tools with this [guide](https://developer.microsoft.com/en-us/windows/mixed-reality/install_the_tools).
+* Build the application and deploy it to Hololens by following the steps below "Export the project from Unity to Visual Studio" in this [guide](https://developer.microsoft.com/en-us/windows/mixed-reality/holograms_101).
